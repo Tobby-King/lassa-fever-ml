@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.ipynb_checkpoints/
+.env
+.venv
+venv/
+env/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Patient-level data must never be committed
+*.xlsx
+*.xls
+*.csv
+!sample_data/synthetic_lassa.csv
